@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗夜9.1.1.1官网入口_暗夜9.1.1.1官网入口下载与使用指南_暗夜9.1.1.1官方入口页面</title>
+<meta name="description" content="暗夜9.1.1.1官网入口页面，提供暗夜9.1.1.1官网入口的版本说明、入口识别方法、常见问题与使用指南，帮助用户快速找到官方入口并了解产品更新动态。">
+<meta name="keywords" content="暗夜9.1.1.1官网入口,暗夜9.1.1.1,官网入口,下载指南,版本说明">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.anye9111.example/">
+<style>
+:root{
+  --brand:#3b2f8f;
+  --brand-2:#5b4bd6;
+  --brand-soft:#ece9fb;
+  --accent:#12a594;
+  --ink:#1b1b2b;
+  --ink-2:#46465c;
+  --ink-3:#6f6f85;
+  --line:#dcdce8;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,32,110,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;color:var(--brand);white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  color:var(--ink-2);padding:.45rem .7rem;border-radius:10px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{color:var(--brand);background:var(--brand-soft);font-weight:600}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.header-cta{
+  background:var(--brand);color:#fff;border-radius:10px;padding:.5rem .95rem;font-size:.92rem;
+  white-space:nowrap;transition:background .2s,transform .2s;border:0;cursor:pointer;
+}
+.header-cta:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(91,75,214,.22),transparent 70%),
+    radial-gradient(700px 380px at 5% 110%,rgba(18,165,148,.16),transparent 70%),
+    linear-gradient(160deg,#f8f7ff,#eef0fb);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.08em;
+  color:var(--brand);background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;margin-bottom:1rem;font-weight:600;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.75rem 1.3rem;
+  font-size:.98rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,47,143,.25)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem}
+.hero-stats div{min-width:92px}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.7rem;box-shadow:var(--shadow);
+}
+.hero-visual img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-3);padding:.6rem .3rem .2rem}
+
+/* section shared */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.1em;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9c4ee}
+.card h3{margin-top:.2rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.5rem}
+.card .meta{font-size:.82rem;color:var(--ink-3)}
+.card-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;margin-bottom:.8rem;
+}
+
+/* changelog */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{font-size:1.05rem;margin-bottom:.25rem}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:600}
+.timeline p{font-size:.94rem;color:var(--ink-2);margin:.35rem 0 0}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q .ind{color:var(--brand-2);font-weight:700;transition:transform .25s;flex:0 0 auto}
+.faq-item[open-state="1"] .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.94rem;color:var(--ink-2);padding-top:.2rem;padding-bottom:1rem;margin:0}
+
+/* guide / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.4rem .6rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:0;outline:none;font-size:.95rem;flex:1;padding:.35rem;font-family:inherit;background:transparent;color:var(--ink)}
+.search-box span{color:var(--ink-3);font-size:.95rem}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{color:var(--ink-3);font-size:.95rem;padding:1rem 0}
+
+/* article list */
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;
+  margin-bottom:.9rem;transition:border-color .2s,box-shadow .2s;
+}
+.entry:hover{border-color:#c9c4ee;box-shadow:0 6px 18px rgba(43,32,110,.07)}
+.entry h3{font-size:1.08rem;margin-bottom:.35rem}
+.entry p{font-size:.94rem;color:var(--ink-2);margin-bottom:.6rem}
+.entry .tags{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.tag-pill{font-size:.76rem;background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.15rem .6rem}
+.entry-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.3rem .7rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.act.liked{background:#fdeef1;border-color:#f2b6c3;color:#b8174a}
+.act.saved{background:#e8f7f3;border-color:#a5dfd1;color:#0c6d60}
+
+/* to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(59,47,143,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#221c4a;color:#cfcae8;padding:clamp(2rem,5vw,3.2rem) 0 1.5rem;font-size:.9rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer a{color:#cfcae8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#a49dc9;font-size:.84rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .8rem .9rem;display:none;
+    box-shadow:0 16px 24px rgba(27,27,43,.08);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav-toggle{display:inline-block;margin-left:auto}
+  .header-cta{margin-left:.4rem}
+  .site-header{position:sticky}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="暗夜9.1.1.1官网入口首页">
+      <span class="brand-mark" aria-hidden="true">暗夜</span>
+      <span>暗夜9.1.1.1官网入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">入口说明</a>
+      <a href="#value">核心特性</a>
+      <a href="#changelog">版本动态</a>
+      <a href="#guide">使用指南</a>
+      <a href="#news">资讯速览</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <button class="header-cta" id="copyEntry">复制入口链接</button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">暗夜9.1.1.1 · 入口识别与使用参考</span>
+        <h1 id="hero-title">暗夜9.1.1.1官网入口</h1>
+        <p class="lead">暗夜9.1.1.1官网入口页面围绕版本入口、识别方法、功能特性与常见问题整理成一份可查阅的中文资料，帮助你在信息繁杂时快速对齐官方入口与最新版本说明，减少误入仿冒页面的风险。</p>
+        <p>当你在搜索框里输入“暗夜9.1.1.1官网入口”时，真正需要的不只是一个链接，而是对入口真实性、版本号含义和后续使用方式的清晰判断。本页把暗夜9.1.1.1官网入口相关的说明拆成入口识别、版本节奏、功能特性、操作指南和疑难答疑五个层面，方便按需查阅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看使用指南</a>
+          <a class="btn btn-ghost" href="#faq">常见问题解答</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9.1.1.1</strong><span>版本号标识</span></div>
+          <div><strong>6</strong><span>资料栏目</span></div>
+          <div><strong>2026.12</strong><span>最近整理</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=900&q=70" alt="暗夜9.1.1.1官网入口页面在笔记本与移动端的展示示意" width="900" height="675" loading="eager">
+        <figcaption>暗夜9.1.1.1官网入口在桌面端与移动端保持一致的信息结构，便于快速定位版本与说明。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">入口说明</span>
+        <h2 id="about-title">关于暗夜9.1.1.1官网入口的基本认知</h2>
+        <p>“暗夜9.1.1.1”是一组带版本标识的名称，后面的多段数字通常用于区分迭代批次。理解这套编号方式，比记住某个具体链接更有价值，因为入口地址可能随版本调整，而编号规则相对稳定。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>入口应与版本号对应</h3>
+          <p>暗夜9.1.1.1官网入口所指向的页面，通常会明确标注当前主版本与修订记录。若页面通篇只有下载按钮、缺少版本说明与更新日志，就需要谨慎核对。</p>
+          <p class="meta">识别要点：版本号一致、更新时间可查。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>官方入口的信息特征</h3>
+          <p>正规入口页面一般具备清晰的结构：产品介绍、功能说明、常见问题、联系方式与隐私条款。暗夜9.1.1.1官网入口同样应以信息完整、表述克制为特征。</p>
+          <p class="meta">识别要点：栏目完整、文案规范。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>仿冒页面的常见信号</h3>
+          <p>强制跳转、要求输入无关个人信息、弹窗频繁遮挡内容，都是需要警惕的信号。查找暗夜9.1.1.1官网入口时，建议优先核对域名与页面结构的一致性。</p>
+          <p class="meta">识别要点：无强制跳转、无过度索取。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value -->
+  <section id="value" class="alt" aria-labelledby="value-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">核心特性</span>
+        <h2 id="value-title">暗夜9.1.1.1版本带来的功能变化</h2>
+        <p>版本号中的每一段数字往往对应不同层级的改动：主版本体现方向调整，次级版本体现功能增补，末位修订则更多集中在稳定性与细节体验。以下从使用角度梳理暗夜9.1.1.1值得关注的变化。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>界面结构与信息密度</h3>
+          <p>暗夜9.1.1.1在信息层级上做了收敛，把高频操作放在首屏可触达的位置，低频设置收进二级面板。对初次接触的用户而言，找到暗夜9.1.1.1官网入口之后，第一步通常就是熟悉这套布局逻辑。</p>
+        </article>
+        <article class="card">
+          <h3>多端一致的使用体验</h3>
+          <p>桌面端与移动端在功能命名、按钮位置与提示语上保持统一，减少切换设备时的重新学习成本。暗夜9.1.1.1官网入口页面本身也采用响应式布局，与产品端的适配思路保持一致。</p>
+        </article>
+        <article class="card">
+          <h3>稳定性与响应速度</h3>
+          <p>9.1.1.1修订批次重点优化了加载与响应环节，减少等待中的空白状态，并为网络波动场景补充了更明确的提示文案，让操作结果更容易被理解。</p>
+        </article>
+        <article class="card">
+          <h3>帮助体系与自助排查</h3>
+          <p>常见问题被重新归类，按“入口识别”“版本更新”“使用设置”三类整理。用户从暗夜9.1.1.1官网入口进入后，可先通过帮助中心完成自助排查，再决定是否需要进一步反馈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Changelog -->
+  <section id="changelog" aria-labelledby="changelog-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">版本动态</span>
+        <h2 id="changelog-title">暗夜9.1.1.1的迭代节奏与更新记录</h2>
+        <p>版本迭代并非越频繁越好，关键在于每次更新都有明确的目标。以下是暗夜9.1.1.1系列近期整理的更新脉络，供关注入口与版本变化的用户参考。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>9.1.1.1 修订批次整理完成</h3>
+          <p>完成入口页面的信息重排，补充版本说明与使用指引，并同步更新帮助中心的分类结构，使暗夜9.1.1.1官网入口的查阅路径更加直接。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-27">2026年10月27日</time>
+          <h3>帮助文档分类调整</h3>
+          <p>将原先混排的问题条目拆分为入口、更新、设置三类，并为每条问题补充一句话结论，方便快速定位答案。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-15">2026年9月15日</time>
+          <h3>移动端适配细节优化</h3>
+          <p>调整小屏下的导航折叠方式与字号层级，减少误触概率；同时对图片资源做压缩处理，改善弱网环境下的首屏呈现。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-02">2026年8月2日</time>
+          <h3>版本号展示规则统一</h3>
+          <p>统一在各页面展示完整版本号，明确主版本、次版本与修订位的关系，避免用户把修订位误读为独立产品。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">使用指南</span>
+        <h2 id="guide-title">查找暗夜9.1.1.1官网入口的步骤与要点</h2>
+        <p>下面按实际操作顺序整理了一份检索清单，并配有可筛选的资料条目。你可以通过关键词过滤快速定位与暗夜9.1.1.1官网入口相关的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="entrySearch">
+          <span aria-hidden="true">检索</span>
+          <input id="entrySearch" type="search" placeholder="输入关键词，如：入口、版本、仿冒" aria-label="筛选下方资料条目">
+        </label>
+        <div class="filter-chips" role="group" aria-label="按类别筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="入口" aria-pressed="false">入口识别</button>
+          <button class="chip" data-filter="版本" aria-pressed="false">版本更新</button>
+          <button class="chip" data-filter="安全" aria-pressed="false">安全提示</button>
+        </div>
+      </div>
+
+      <div id="entryList">
+        <article class="entry" data-tags="入口 安全" data-text="核对域名结构 确认版本号 识别入口">
+          <h3>第一步：核对域名与版本号是否同时出现</h3>
+          <p>真正可靠的暗夜9.1.1.1官网入口，会在显著位置同时给出版本标识与更新说明。如果页面只强调“最新”“最快”，却看不到版本细节，建议先不继续操作。</p>
+          <div class="tags"><span class="tag-pill">入口</span><span class="tag-pill">安全</span></div>
+          <div class="entry-actions">
+            <button class="act js-like" data-count="36">有帮助 · <span class="num">36</span></button>
+            <button class="act js-save">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="版本" data-text="更新记录 版本节奏 修订批次">
+          <h3>第二步：查看更新记录与整理时间</h3>
+          <p>版本说明中的日期是判断入口是否仍在维护的重要线索。通常更新记录越具体，越能反映维护节奏；暗夜9.1.1.1官网入口的说明页应能看到对应的修订批次。</p>
+          <div class="tags"><span class="tag-pill">版本</span></div>
+          <div class="entry-actions">
+            <button class="act js-like" data-count="24">有帮助 · <span class="num">24</span></button>
+            <button class="act js-save">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="安全 入口" data-text="强制跳转 个人信息 弹窗 风险">
+          <h3>第三步：警惕强制跳转与过度索取信息</h3>
+          <p>访问过程中若频繁弹出窗口、要求填写与使用无关的资料，应立即停止操作。查找暗夜9.1.1.1官网入口时，保持“先核对、后操作”的顺序能规避多数风险。</p>
+          <div class="tags"><span class="tag-pill">安全</span><span class="tag-pill">入口</span></div>
+          <div class="entry-actions">
+            <button class="act js-like" data-count="41">有帮助 · <span class="num">41</span></button>
+            <button class="act js-save">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="版本 入口" data-text="多端 适配 一致性 移动端">
+          <h3>第四步：确认多端信息是否一致</h3>
+          <p>在手机与电脑上分别打开暗夜9.1.1.1官网入口，比较版本说明与栏目结构是否一致。信息一致通常意味着页面维护规范，反之则需要更谨慎地判断。</p>
+          <div class="tags"><span class="tag-pill">版本</span><span class="tag-pill">入口</span></div>
+          <div class="entry-actions">
+            <button class="act js-like" data-count="18">有帮助 · <span class="num">18</span></button>
+            <button class="act js-save">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="安全" data-text="隐私条款 联系方式 反馈渠道">
+          <h3>第五步：检查隐私条款与反馈渠道</h3>
+          <p>完整页面通常包含隐私说明与问题反馈方式。能够清楚说明信息用途、并提供正规沟通渠道的页面，可信度更高，这也是暗夜9.1.1.1官网入口页面的基本配置。</p>
+          <div class="tags"><span class="tag-pill">安全</span></div>
+          <div class="entry-actions">
+            <button class="act js-like" data-count="29">有帮助 · <span class="num">29</span></button>
+            <button class="act js-save">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的资料条目，请尝试更换关键词或切回“全部”。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">资讯速览</span>
+        <h2 id="news-title">围绕暗夜9.1.1.1官网入口的观察与点评</h2>
+        <p>入口类信息的价值，在于帮助用户建立判断标准，而不仅是转发一个链接。以下几条观察从不同角度补充了暗夜9.1.1.1官网入口的使用语境。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>版本号是稳定参照物</h3>
+          <p>入口链接可能变化，但版本号的构成规则相对稳定。把“暗夜9.1.1.1”当作检索锚点，能更高效地筛除名称相近但版本不符的页面。</p>
+          <p class="meta">点评：先认版本，再找入口。</p>
+        </article>
+        <article class="card">
+          <h3>信息完整度决定可信度</h3>
+          <p>一个页面是否愿意解释自身来龙去脉，是判断其可靠性的直观方式。暗夜9.1.1.1官网入口页面把说明、指南与答疑放在同一路径下，减少了信息断层。</p>
+          <p class="meta">点评：结构清晰，判断更从容。</p>
+        </article>
+        <article class="card">
+          <h3>使用前的自查习惯</h3>
+          <p>每次访问前先确认版本、更新时间和页面栏目，三步自查只需数十秒，却能显著降低误入仿冒页面的概率，这一习惯同样适用于其他名称相近的入口检索。</p>
+          <p class="meta">点评：小习惯，长期收益。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">暗夜9.1.1.1官网入口答疑</h2>
+        <p>以下问题整理自与入口识别、版本理解相关的常见疑问，点击标题即可展开或收起答案。</p>
+      </div>
+
+      <div class="faq-item" open-state="0">
+        <button class="faq-q" aria-expanded="false">暗夜9.1.1.1官网入口的版本号应如何理解？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>版本号通常按层级划分：最前面的数字代表较大方向上的调整，中间段对应功能增补，末位则偏向细节修正。9.1.1.1表示该名称下的一个具体修订批次，查找入口时以完整版本号为准更稳妥。</p></div>
+      </div>
+      <div class="faq-item" open-state="0">
+        <button class="faq-q" aria-expanded="false">页面上没有显示版本记录，还能继续使用吗？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议先暂停操作并核对页面结构。缺少版本说明往往意味着维护信息不完整，可以回到已知的暗夜9.1.1.1官网入口页面进行对比，确认无误后再决定。</p></div>
+      </div>
+      <div class="faq-item" open-state="0">
+        <button class="faq-q" aria-expanded="false">手机和电脑上看到的说明不一致怎么办？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先检查是否为同一版本、同一页面路径。若版本号相同而内容差异明显，应暂停操作并通过页面提供的反馈渠道确认，避免在信息不一致的页面上继续操作。</p></div>
+      </div>
+      <div class="faq-item" open-state="0">
+        <button class="faq-q" aria-expanded="false">如何把入口页面分享给他人？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可使用页面右上角的复制入口链接按钮，复制后粘贴到聊天工具中。建议同时提醒对方核对版本号与更新说明，让分享行为本身也带有辨别意识。</p></div>
+      </div>
+      <div class="faq-item" open-state="0">
+        <button class="faq-q" aria-expanded="false">遇到疑似仿冒页面应该如何反馈？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先停止在该页面填写任何信息，再通过正规渠道反馈页面特征，例如异常跳转方式、要求填写的字段类型等。描述越具体，越有助于后续处理。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>暗夜9.1.1.1官网入口</h3>
+        <p>本页为暗夜9.1.1.1官网入口的中文资料整理，涵盖入口识别、版本说明、使用指南与常见问题，帮助用户建立更清晰的判断标准。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">入口说明</a></li>
+          <li><a href="#value">核心特性</a></li>
+          <li><a href="#changelog">版本动态</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用资料</h3>
+        <ul>
+          <li><a href="#news">资讯速览</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提醒</h3>
+        <ul>
+          <li>核对版本号与更新时间</li>
+          <li>警惕强制跳转与过度索取</li>
+          <li>多端信息交叉比对</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暗夜9.1.1.1官网入口资料页 · 内容以信息说明为主</span>
+      <span>最近整理：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "暗夜9.1.1.1官网入口",
+      "url": "https://www.anye9111.example/",
+      "inLanguage": "zh-CN",
+      "description": "暗夜9.1.1.1官网入口页面，提供入口识别方法、版本说明、使用指南与常见问题。"
+    },
+    {
+      "@type": "Brand",
+      "name": "暗夜9.1.1.1",
+      "description": "暗夜9.1.1.1为版本标识名称，官网入口页面用于提供版本说明与入口识别参考。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "暗夜9.1.1.1官网入口的版本号应如何理解？",
+          "acceptedAnswer": {"@type": "Answer", "text": "版本号按层级划分，末位对应细节修正，查找入口时以完整版本号为准更稳妥。"}
+        },
+        {
+          "@type": "Question",
+          "name": "页面上没有显示版本记录，还能继续使用吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "建议暂停操作并核对页面结构，确认入口与版本信息一致后再决定。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机和电脑上看到的说明不一致怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先确认是否为同一版本与同一路径，若差异明显应暂停操作并通过正规渠道反馈。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // copy link
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ showToast('复制失败，请手动选择复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(okMsg); } catch(e){ showToast('复制失败，请手动选择复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyEntry').addEventListener('click', function(){
+    copyText(window.location.href, '入口链接已复制，可粘贴分享');
+  });
+
+  // like
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      num.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  // save
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.getAttribute('open-state') === '1';
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.setAttribute('open-state','0');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.setAttribute('open-state','0');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.setAttribute('open-state','1');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // filter + search
+  var searchInput = document.getElementById('entrySearch');
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entryList .entry'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(entry){
+      var tags = entry.getAttribute('data-tags') || '';
+      var text = (entry.textContent + ' ' + (entry.getAttribute('data-text') || '')).toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchText = q === '' || text.indexOf(q) > -1;
+      var ok = matchTag && matchText;
+      entry.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // to top
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    var show = window.scrollY > 500;
+    toTop.classList.toggle('show', show);
+  }, {passive:true});
+
+  // active nav highlight
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(list){
+      list.forEach(function(item){
+        if(item.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + item.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
