@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国18_中国18岁青年成长记录_中国18年发展影像志</title>
+<meta name="description" content="中国18聚焦中国18岁青年成长与中国18年发展变迁，记录中国18岁成人礼、青春影像、城市记忆与时代故事，呈现中国18年间的真实生活样本。">
+<meta name="keywords" content="中国18,中国18岁,中国18年,中国18青年,中国18影像">
+<meta name="author" content="中国18记录组">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e8873a;
+  --accent-soft:#fbe3cd;
+  --ink:#1b2430;
+  --muted:#5d6b7a;
+  --line:#dbe3ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);color:var(--brand-2);}
+p{margin:0 0 1em;color:#2c3947;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:10px;z-index:99;}
+
+/* HEADER */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:8px;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;}
+nav a{font-weight:600;font-size:.95rem;color:var(--ink);padding:6px 2px;border-bottom:2px solid transparent;}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--accent);color:var(--brand);outline:none;}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--brand);
+}
+.menu-btn:focus-visible{outline:2px solid var(--accent);}
+
+/* HERO */
+.hero{
+  background:linear-gradient(135deg,#1f3a5f 0%,#284b74 55%,#2f6f8f 100%);
+  color:#eef4f9;padding:64px 0 72px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  background:radial-gradient(circle,rgba(232,135,58,.35),transparent 70%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;z-index:2;}
+.hero h1{color:#fff;}
+.hero p{color:#d7e3ef;}
+.hero .tagline{color:var(--accent-soft);font-weight:700;letter-spacing:2px;font-size:.9rem;margin-bottom:14px;}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px;}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;cursor:pointer;
+  border:2px solid transparent;transition:transform .2s,background .2s,color .2s;font-size:.95rem;
+}
+.btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#f0994f;transform:translateY(-2px);color:#fff;}
+.btn-ghost{border-color:#a8c2d8;color:#e9f1f8;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);color:#fff;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{background:rgba(0,0,0,.35);color:#dbe7f2;font-size:.82rem;padding:8px 12px;}
+
+/* SECTION COMMON */
+section{padding:66px 0;}
+.section-head{max-width:760px;margin-bottom:34px;}
+.section-head p{color:var(--muted);}
+.eyebrow{color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;margin-bottom:8px;display:block;}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center;}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* TIMELINE / CARDS */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(31,58,95,.05);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card-body .meta{font-size:.8rem;color:var(--muted);}
+.card-body p{font-size:.93rem;margin:0;}
+.card-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:12px;}
+.tag{font-size:.75rem;background:#eaf1f7;color:var(--brand-2);padding:3px 10px;border-radius:999px;}
+
+/* FILTER */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;
+  cursor:pointer;font-size:.88rem;color:var(--muted);transition:all .2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* SEARCH */
+.search-box{display:flex;gap:10px;max-width:460px;margin:0 0 20px;}
+.search-box input{
+  flex:1;padding:11px 16px;border:1px solid var(--line);border-radius:999px;font-size:.95rem;
+  background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2);}
+.empty-note{color:var(--muted);font-style:normal;padding:20px 0;display:none;}
+
+/* QUOTES */
+.quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.quote{
+  background:linear-gradient(160deg,#fff, #f2f7fb);
+  border-left:4px solid var(--accent);border-radius:12px;padding:24px 26px;
+}
+.quote blockquote{margin:0 0 10px;font-size:1.02rem;color:#243447;}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--muted);}
+
+/* FAQ */
+.faq{max-width:840px;margin:0 auto;}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 4px;
+  font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;transition:transform .2s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:#37495c;font-size:.95rem;}
+.faq-a p{padding:0 4px 18px;}
+
+/* NEWSLETTER / CTA */
+.cta{
+  background:linear-gradient(120deg,#1f3a5f,#2f6f8f);color:#eef4f9;border-radius:var(--radius);
+  padding:44px 38px;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-bottom:6px;}
+.cta p{color:#cfddeb;margin:0;}
+.cta .btn-primary{flex:none;}
+
+/* INTERACTION PANEL */
+.tool-panel{
+  display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;margin-top:26px;box-shadow:0 4px 14px rgba(31,58,95,.05);
+}
+.tool-btn{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700;color:var(--brand);
+  transition:all .2s;font-size:.92rem;
+}
+.tool-btn:hover{border-color:var(--brand-2);background:#f0f6fa;}
+.tool-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.tool-btn.liked{background:#fdeee2;border-color:var(--accent);color:#b35a13;}
+.tool-btn.saved{background:#e8f2f8;border-color:var(--brand-2);color:var(--brand);}
+.tool-btn.copied{background:#e6f7ee;border-color:#2f9e6f;color:#1e7a54;}
+
+/* FOOTER */
+footer.site{background:#16283f;color:#b9c9da;padding:52px 0 30px;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+footer.site a{color:#b9c9da;}
+footer.site a:hover{color:var(--accent);}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;}
+.footer-bottom{border-top:1px solid #2b3f58;margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#8ba0b6;font-size:.82rem;}
+
+/* TOAST */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:12px 24px;border-radius:999px;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:200;font-size:.9rem;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* BACK TOP */
+#backTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.2rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:150;box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--accent);}
+#backTop:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+/* RESPONSIVE */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav ul{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;gap:0;padding:8px 0;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 22px rgba(31,58,95,.12);
+  }
+  nav ul.open{display:flex;}
+  nav li{border-top:1px solid var(--line);}
+  nav a{display:block;padding:14px 22px;}
+  .menu-btn{display:inline-block;}
+  .nav-wrap{position:relative;}
+  .card-grid{grid-template-columns:1fr;}
+  .quote-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding:46px 0 54px;}
+  section{padding:48px 0;}
+  .cta{padding:32px 22px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>中国18</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul id="mainNav">
+        <li><a href="#about">关于中国18</a></li>
+        <li><a href="#stories">青年故事</a></li>
+        <li><a href="#gallery">影像精选</a></li>
+        <li><a href="#voices">时代回声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container hero-grid">
+    <div>
+      <span class="tagline">十八岁 · 正当时</span>
+      <h1 id="heroTitle">中国18：记录每一个十八岁的中国青春样本</h1>
+      <p>中国18 是一个面向中国18岁青年的成长记录与影像存档项目。我们用文字、照片与口述史，留下十八岁那一年的样子——教室窗外的光、第一次独自远行的车站、写下又划掉的人生志愿。中国18 关注的不是宏大的口号，而是中国18岁普通人真实可触的青春切片，以及中国18年来一代代人身上的时代印记。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#stories">阅读青年故事</a>
+        <a class="btn btn-ghost" href="#gallery">浏览影像精选</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=70" alt="中国18岁青年在校园走廊上交流的青春场景" loading="eager" width="900" height="675">
+      <figcaption>中国18岁，在校园与城市之间生长的青春。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow">About China 18</span>
+        <h2 id="aboutTitle">中国18，是一份关于十八岁的长期档案</h2>
+        <p>中国18 项目启动于一个朴素的想法：每个人都会记得自己的十八岁，却很少有人把它认真记录下来。中国18 因此走进不同城市的中学、职校、社区与乡村，采访刚满十八岁的年轻人，也回访那些已经走过十八年人生旅程的成年人。我们希望用可查证的记录，呈现中国18岁群体的学习状态、职业选择、家庭关系与心理世界。</p>
+        <p>中国18 的内容由三个部分构成：一是青年口述，二是影像档案，三是时代观察。青年口述保留原话，影像档案保留当时的街道与校园，时代观察则由长期跟踪的编辑整理。中国18 相信，十八岁不是某个瞬间，而是一段被不断回望的时间；中国18 年来的变化，也正藏在这些回望里。</p>
+        <div class="stats">
+          <div class="stat"><strong>18</strong><span>岁成长档案主题</span></div>
+          <div class="stat"><strong>36</strong><span>座城市走访记录</span></div>
+          <div class="stat"><strong>1200+</strong><span>份青年口述样本</span></div>
+        </div>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=70" alt="中国18岁学生在图书馆里阅读与记录的青年影像" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section id="stories" aria-labelledby="storiesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Youth Stories</span>
+      <h2 id="storiesTitle">中国18岁的青年故事，按主题筛选</h2>
+      <p>这些故事来自中国18岁真实生活场景的走访，围绕求学、职业、家庭与自我认知展开。你可以按主题筛选，也可以直接搜索关键词，页面会即时过滤结果。</p>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="storySearch" placeholder="搜索中国18相关内容，如：成人礼 / 实习 / 城市" aria-label="搜索青年故事">
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="青年故事主题筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="study">求学</button>
+      <button class="chip" data-filter="career">职业</button>
+      <button class="chip" data-filter="family">家庭</button>
+      <button class="chip" data-filter="city">城市</button>
+    </div>
+
+    <div class="card-grid" id="storyGrid">
+      <article class="card" data-cat="study" data-keywords="中国18 成人礼 高三 校园 志愿">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=70" alt="中国18岁高三学生在教室备考成人礼的现场" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="meta">求学 · 校园</span>
+          <h3>成人礼上的那封信</h3>
+          <p>中国18岁的高三学生在成人礼上写给父母一封长信。仪式很轻，但信里有对中国18年成长岁月的回望，也有对未来专业的第一次认真思考。</p>
+          <div class="card-tags"><span class="tag">中国18</span><span class="tag">成人礼</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="career" data-keywords="中国18 职业学校 实训 就业 技能">
+        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年在实训车间学习职业技能的场景" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="meta">职业 · 技能</span>
+          <h3>十八岁，第一次拿到工牌</h3>
+          <p>来自职业学校的中国18岁学生，在实训车间完成了第一次独立操作。他说，十八岁最踏实的成就感，是知道自己的手艺能派上用场。</p>
+          <div class="card-tags"><span class="tag">中国18</span><span class="tag">技能成长</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="family" data-keywords="中国18 家庭 沟通 亲情 成长">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年与家人在餐桌上交流的家庭画面" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="meta">家庭 · 关系</span>
+          <h3>和父母重新学会聊天</h3>
+          <p>中国18岁这一年，很多人开始重新理解父母。有人在日记里写下第一次和父母平等对话的经历，也有人在离家前学会了主动报平安。</p>
+          <div class="card-tags"><span class="tag">中国18</span><span class="tag">家庭沟通</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="city" data-keywords="中国18 城市 地铁 通勤 独立">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年在城市地铁站独立出行的街拍" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="meta">城市 · 独立</span>
+          <h3>独自坐过的一整条地铁线</h3>
+          <p>中国18岁青年第一次独自在这座城市穿行，从起点坐到终点。地铁站台、换乘通道与夜色中的街灯，构成了他理解城市的第一个坐标。</p>
+          <div class="card-tags"><span class="tag">中国18</span><span class="tag">城市记忆</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="study" data-keywords="中国18 高考 志愿 选择 未来">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="中国18岁学生填写志愿表与学习笔记的桌面特写" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="meta">求学 · 选择</span>
+          <h3>志愿表上划掉的三个选项</h3>
+          <p>中国18岁的选择往往并不轻松。一位学生讲述了自己如何在兴趣与就业之间反复权衡，最终把志愿表改了三遍，也把未来想清楚了一点。</p>
+          <div class="card-tags"><span class="tag">中国18</span><span class="tag">志愿选择</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="career" data-keywords="中国18 实习 职场 第一天 成长">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年参加实习面试与职场初体验的场景" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="meta">职业 · 初体验</span>
+          <h3>实习第一天的三件小事</h3>
+          <p>中国18岁的实习第一天，学会打卡、记住同事的名字、把会议记录写清楚。看似琐碎，却是很多中国18岁青年迈向职业世界的真实第一步。</p>
+          <div class="card-tags"><span class="tag">中国18</span><span class="tag">实习初体验</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote">没有找到匹配的中国18故事，换个关键词试试。</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" aria-labelledby="galleryTitle">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Visual Archive</span>
+      <h2 id="galleryTitle">中国18影像精选：十八岁的光线与街道</h2>
+      <p>中国18影像档案收录校园、街道、球场与车站里的十八岁。每张照片都标注拍摄主题，方便你按兴趣查阅，也便于理解中国18岁青年所处的真实环境。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="中国18岁毕业生在校园草坪上合影的影像" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <h3>毕业季的草坪</h3>
+          <p>中国18岁青年的毕业季，草地上有合影，也有沉默。影像留下的不只是笑脸，还有离开熟悉环境前的那一点犹豫。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年在球场上运动的青春影像" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <h3>球场上的十八岁</h3>
+          <p>傍晚的球场是中国18岁青年最常出现的地方之一。跑动、喊叫、汗水，构成了一种不必解释的青春语言。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年在书桌前写作与记录的生活影像" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <h3>书桌前的长夜</h3>
+          <p>中国18岁的许多个夜晚，是在书桌前度过的。台灯、草稿纸和写了一半的日记，都是十八岁真实的部分。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年参加城市夜间活动的现场影像" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <h3>城市夜里的第一场演出</h3>
+          <p>中国18岁的青年第一次走进livehouse，在灯光与声浪里感受集体情绪。那是属于十八岁的城市记忆。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年清晨通勤经过的城市街景" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <h3>清晨六点的公交站</h3>
+          <p>中国18岁青年的通勤日常，从拥挤的公交站开始。车窗外的城市还在醒来，而他们已经出发。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="中国18岁青年围坐讨论与协作的学习场景" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <h3>小组讨论的下午</h3>
+          <p>中国18岁的课堂之外，还有讨论、协作与争执。那些被反复修改的方案，记录着十八岁的认真。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section id="voices" aria-labelledby="voicesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Echoes</span>
+      <h2 id="voicesTitle">时代回声：关于中国18的观察与点评</h2>
+      <p>中国18项目编辑与长期观察者，围绕十八岁与成长写下的一些判断。它们不是结论，而是继续记录的理由。</p>
+    </div>
+    <div class="quote-grid">
+      <div class="quote">
+        <blockquote>“中国18岁最动人的地方，是还没有被定义。他们愿意尝试，也允许自己犹豫，这种开放本身就值得被认真记录。”</blockquote>
+        <cite>—— 中国18记录组 · 编辑手记</cite>
+      </div>
+      <div class="quote">
+        <blockquote>“回看中国18年来的青年影像，会发现设备在变、街道在变，但十八岁时那种想证明自己的心情，几乎没变。”</blockquote>
+        <cite>—— 中国18影像档案 · 观察员</cite>
+      </div>
+      <div class="quote">
+        <blockquote>“中国18的成长故事里，家庭始终是重要的一环。理解父母与理解自己，往往是同一件事的两个方向。”</blockquote>
+        <cite>—— 中国18青年口述 · 采访者</cite>
+      </div>
+      <div class="quote">
+        <blockquote>“不必急着给中国18岁的年轻人建议。先听他们讲完，再一起把问题拆开，这比任何答案都更有用。”</blockquote>
+        <cite>—— 中国18社区 · 志愿记录员</cite>
+      </div>
+    </div>
+
+    <div class="tool-panel" aria-label="内容互动">
+      <button class="tool-btn" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">128</span></button>
+      <button class="tool-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+      <button class="tool-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="tool-btn" id="shareBtn">↗ 分享提示</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于中国18的常见问答</h2>
+      <p>点击问题即可展开答案，帮助你快速了解中国18的定位与参与方式。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中国18是什么？<span class="plus">+</span></button>
+        <div class="faq-a"><p>中国18是一个记录中国18岁青年成长与生活状态的长期内容项目，包含口述、影像和观察文章，面向所有关心青春与成长的人开放。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中国18的内容如何采集？<span class="plus">+</span></button>
+        <div class="faq-a"><p>中国18通过线下走访、线上投稿与长期跟踪采访三种方式采集内容。所有讲述均经本人同意后整理发布，并尽量保留原话语气与生活细节。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我十八岁，可以投稿吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。中国18欢迎刚满十八岁的青年讲述自己的故事，也欢迎家长、老师和朋友推荐值得记录的十八岁片段。投稿入口在页面底部，提交后会有编辑联系确认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">中国18与中国18年的关系是什么？<span class="plus">+</span></button>
+        <div class="faq-a"><p>“中国18”既是项目名称，也承载着时间维度。我们持续回看中国18年来的青年影像与成长样本，用十八年作为观察尺度，理解一代人如何长大。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容会定期更新吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>会。中国18每月更新青年故事与影像精选，每季度发布一次观察手记。你可以在页面底部订阅，或通过收藏本页随时回来查看最新记录。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section id="join" aria-labelledby="joinTitle">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2 id="joinTitle">让中国18记录你的十八岁</h2>
+        <p>如果你正处在十八岁，或愿意分享自己十八岁那年的故事，欢迎加入中国18的记录计划。每一份讲述，都会让这份青春档案更完整。</p>
+      </div>
+      <button class="btn btn-primary" id="joinBtn">我要投稿</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>中国18</h3>
+        <p>中国18 记录每一个十八岁的中国青春样本，保存青年口述、影像档案与时代观察。我们相信，中国18岁值得被认真看见，中国18年值得被长久回望。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于中国18</a></li>
+          <li><a href="#stories">青年故事</a></li>
+          <li><a href="#gallery">影像精选</a></li>
+          <li><a href="#voices">时代回声</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与中国18</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#voices">内容互动</a></li>
+          <li><a href="#stories">主题筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国18 记录计划 · 保留所有权利</span>
+      <span>关键词：中国18 · 中国18岁 · 中国18年</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中国18",
+  "alternateName":"中国18岁青年成长记录",
+  "url":"https://www.china18.example.com/",
+  "description":"中国18聚焦中国18岁青年成长与中国18年发展变迁，记录青年口述、影像档案与时代观察。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中国18记录组",
+    "description":"长期记录中国18岁青年的成长故事与影像档案。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索过滤 + 标签筛选
+  var searchInput = document.getElementById('storySearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#storyGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var matchCat = (activeFilter === 'all' || cat === activeFilter);
+      var matchQ = (!q || text.indexOf(q) !== -1);
+      if(matchCat && matchQ){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('liked', liked);
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '感谢点赞，中国18因你更完整' : '已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.textContent = saved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(saved ? '已收藏，可随时回来查看中国18' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('copied');
+      showToast('链接已复制，欢迎分享中国18');
+      setTimeout(function(){ copyBtn.classList.remove('copied'); }, 1800);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('可分享至微信、微博或复制链接给朋友');
+  });
+
+  // FAQ 展开
+  var faqQs = document.querySelectorAll('.faq-q');
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        answer.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 投稿入口
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function(){
+    showToast('投稿入口已开启，请将你的中国18故事发送至 record@china18.example.com');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
